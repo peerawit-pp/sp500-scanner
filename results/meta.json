@@ -1,13 +1,13 @@
 {
-  "scanned_at": "2026-12-16T23:37:44.276063+00:00",
-  "last_4h_bar": "2026-12-16 13:30",
-  "n_symbols": 619,
+  "scanned_at": "2026-12-17T21:32:21.902168+00:00",
+  "last_4h_bar": "2026-12-17 13:30",
+  "n_symbols": 614,
   "min_cap_b": 10.0,
   "universe": "S&P 500 + NASDAQ 100 + Dow 30 + NASDAQ Composite, ≥ 10B",
   "params": "Pine default (Stoch 9/3, OS 20, OB 80, Max Scan 80, Trail 5, Lookback 3 ทั้งขาขึ้น/ขาลง), หัว Fibo 4H/1H, EMA89 4H, แท่งที่ปิดแล้ว",
   "missing": {
     "1h": 0
   },
-  "duration_sec": 123,
+  "duration_sec": 72,
   "format": "fibo-heads-v4"
 }
