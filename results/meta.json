@@ -1,6 +1,6 @@
 {
-  "scanned_at": "2026-12-29T01:17:47.772344+00:00",
-  "last_4h_bar": "2026-12-28 13:30",
+  "scanned_at": "2026-12-29T22:52:46.252001+00:00",
+  "last_4h_bar": "2026-12-29 13:30",
   "n_symbols": 615,
   "min_cap_b": 10.0,
   "universe": "S&P 500 + NASDAQ 100 + Dow 30 + NASDAQ Composite, ≥ 10B",
@@ -8,6 +8,6 @@
   "missing": {
     "1h": 0
   },
-  "duration_sec": 77,
+  "duration_sec": 78,
   "format": "fibo-heads-v4"
 }
